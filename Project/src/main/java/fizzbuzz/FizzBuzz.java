@@ -10,7 +10,9 @@ public final class FizzBuzz {
     }
 
     public static void main(String[] args) {
-        // The GREEN step will print the sequence here.
+        for (int number = 1; number <= 100; number++) {
+            System.out.println(convert(number));
+        }
     }
 
     public static String convert(int number) {
