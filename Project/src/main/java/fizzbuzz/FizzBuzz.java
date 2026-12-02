@@ -1,6 +1,9 @@
 package fizzbuzz;
 
-public class FizzBuzz {
+public final class FizzBuzz {
+    private FizzBuzz() {
+    }
+
     public static String convert(int number) {
         return String.valueOf(number);
     }
