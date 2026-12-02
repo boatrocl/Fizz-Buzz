@@ -9,4 +9,9 @@ class FizzBuzzTest {
     void returnsNumberAsTextForOne() {
         assertEquals("1", FizzBuzz.convert(1));
     }
+
+    @Test
+    void returnsFizzForThree() {
+        assertEquals("Fizz", FizzBuzz.convert(3));
+    }
 }
