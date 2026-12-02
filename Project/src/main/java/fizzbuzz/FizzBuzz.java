@@ -10,6 +10,9 @@ public final class FizzBuzz {
     }
 
     public static String convert(int number) {
+        if (isMultipleOf(number, FIZZ_DIVISOR) && isMultipleOf(number, BUZZ_DIVISOR)) {
+            return FIZZ + BUZZ;
+        }
         if (isMultipleOf(number, FIZZ_DIVISOR)) {
             return FIZZ;
         }
