@@ -11,6 +11,9 @@ public final class FizzBuzz {
         if (isMultipleOf(number, FIZZ_DIVISOR)) {
             return FIZZ;
         }
+        if (isMultipleOf(number, 5)) {
+            return "Buzz";
+        }
         return String.valueOf(number);
     }
 
