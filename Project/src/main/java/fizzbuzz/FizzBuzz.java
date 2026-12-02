@@ -9,6 +9,10 @@ public final class FizzBuzz {
     private FizzBuzz() {
     }
 
+    public static void main(String[] args) {
+        // The GREEN step will print the sequence here.
+    }
+
     public static String convert(int number) {
         String result = "";
         if (isMultipleOf(number, FIZZ_DIVISOR)) {
