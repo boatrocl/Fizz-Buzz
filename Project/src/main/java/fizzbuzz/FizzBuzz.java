@@ -10,13 +10,14 @@ public final class FizzBuzz {
     }
 
     public static String convert(int number) {
+        String result = "";
         if (isMultipleOf(number, FIZZ_DIVISOR)) {
-            return FIZZ;
+            result += FIZZ;
         }
         if (isMultipleOf(number, BUZZ_DIVISOR)) {
-            return BUZZ;
+            result += BUZZ;
         }
-        return String.valueOf(number);
+        return result.isEmpty() ? String.valueOf(number) : result;
     }
 
     private static boolean isMultipleOf(int number, int divisor) {

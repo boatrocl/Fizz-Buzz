@@ -19,4 +19,9 @@ class FizzBuzzTest {
     void returnsBuzzForFive() {
         assertEquals("Buzz", FizzBuzz.convert(5));
     }
+
+    @Test
+    void returnsFizzBuzzForFifteen() {
+        assertEquals("FizzBuzz", FizzBuzz.convert(15));
+    }
 }
